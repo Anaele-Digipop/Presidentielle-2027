@@ -11,12 +11,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Présidentielle 27">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#7b4dff">
 <title>Présidentielle 2027 · Candidats</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: sobre, factuel, comme un bulletin officiel ; aucune couleur de parti.
+/* VOICE: factuel mais chaleureux et coloré ; aucune couleur attribuée à un candidat.
    IDEA: le bulletin de vote et le surligneur du lecteur qui annote.
    PICTURE: une pile de bulletins blancs, un par candidat, ordre alphabétique.
    COLOUR and TYPE: blanc papier, encre noire, surligneur jaune ; Archivo + Inter.
@@ -124,11 +124,62 @@ nav.bar a{min-height:60px;display:grid;place-items:center;text-align:center;text
 nav.bar a.on{color:var(--ink);box-shadow:inset 0 3px 0 var(--ink)}
 @media(prefers-reduced-motion:reduce){.ballot{transition:none}}
 @media(max-width:600px){.agenda .item{grid-template-columns:1fr;gap:2px}}
+
+header.top h1 .k{display:block;font-size:.5em;text-transform:uppercase;letter-spacing:.08em;opacity:.92}
+header.top h1 .yr{display:block;font-size:2em;line-height:.95;letter-spacing:-.04em}
+.count b{display:inline-block}
+.count span{display:block;margin-top:6px}
+.count{text-align:left}
+/* ===== Identité colorée (déc. 2026) =====
+   Six couleurs vives utilisées à parts égales, par onglet ; aucune couleur n'est attribuée à un candidat. */
+:root{--bg:light-dark(#fff7ef,#141218);--paper:light-dark(#ffffff,#1f1c25);--line:light-dark(#f0e3d6,#34303d);--mute:light-dark(#6b6270,#b3abba);
+ --c-vi:#7b4dff;--c-ro:#ff4d8d;--c-or:#ff8a1f;--c-ja:#ffc533;--c-tu:#00b3a4;--c-bl:#2f7bff;--acc:var(--c-vi);--accSoft:light-dark(#efe8ff,#2c2442);
+ --grad:linear-gradient(120deg,#7b4dff 0%,#ff4d8d 48%,#ff8a1f 100%);--r:16px}
+body{background:var(--bg)}
+#v-candidats,#v-fiche{--acc:var(--c-vi);--accSoft:light-dark(#efe8ff,#2c2442)}
+#v-comparer{--acc:var(--c-tu);--accSoft:light-dark(#dcf7f4,#173532)}
+#v-pro{--acc:var(--c-or);--accSoft:light-dark(#ffeedd,#3a2a19)}
+#v-sondages{--acc:var(--c-ro);--accSoft:light-dark(#ffe3ee,#3b1f2b)}
+#v-agenda{--acc:var(--c-bl);--accSoft:light-dark(#e2edff,#1b2840)}
+#v-methode{--acc:var(--c-vi)}
+header.top{background:var(--grad);position:relative;padding-bottom:26px}
+header.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--c-vi) 0 16.6%,var(--c-ro) 0 33.3%,var(--c-or) 0 50%,var(--c-ja) 0 66.6%,var(--c-tu) 0 83.3%,var(--c-bl) 0)}
+header.top h1{letter-spacing:-.02em;text-shadow:0 2px 0 rgba(0,0,0,.08)}
+header.top p,.count span{color:rgba(255,255,255,.88)}
+.count b{background:#fff;color:#2a1a4a;border-radius:12px;padding:4px 12px;box-shadow:0 6px 16px -6px rgba(0,0,0,.35)}
+.search,.ballot,.list,.hero,.sec,.mx,.stat,.ctx,.how,.legal,.warn,.inst{border-radius:var(--r)}
+.search{border-width:2px}.search:focus-visible{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px var(--accSoft)}
+.ballot{border-color:var(--line);box-shadow:0 10px 24px -18px rgba(80,40,140,.45)}
+.ballot:hover{transform:translateY(-3px);border-color:var(--acc)}
+.ballot .arrow{color:var(--acc)}
+.ini{border:0;border-radius:50%;background:var(--grad);color:#fff;box-shadow:0 6px 14px -8px rgba(123,77,255,.8)}
+.tag{border-radius:999px}.tag.warn{background:var(--c-ja);border-color:var(--c-ja);color:#2a1a00}
+mark{background:var(--c-ja);border-radius:4px}
+.tab,.chip{border-radius:999px;border-width:2px}
+.tab[aria-selected=true],.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.sec{border-color:var(--line);box-shadow:0 10px 24px -20px rgba(80,40,140,.35)}
+h2.sh,.view>h2,.view>h3{color:light-dark(#2a1a4a,#f4eefc)}
+.track{border-radius:999px;border:0;background:var(--accSoft);overflow:hidden}
+.track i{background:var(--acc);border-radius:999px;top:0;bottom:0}
+.cell{border-radius:999px}.cell.c2{background:var(--acc);color:#fff}.cell.c1{border-color:var(--acc);color:var(--acc)}
+.lvl{border-radius:999px}.lvl.l2{background:var(--acc);border-color:var(--acc);color:#fff}
+.legal,.ctx{border-left:0;background:var(--accSoft)}
+.how{border-left:0;background:var(--accSoft)}
+.warn{background:light-dark(#fff1c7,#3a3015);color:var(--ink)}
+.src{color:var(--acc)}
+.toggle input{accent-color:var(--acc)}
+.inst{background:var(--grad)}.inst .go{background:#fff;color:#2a1a4a;border-radius:999px}.inst .x{color:#fff}
+nav.bar{border-top:0;box-shadow:0 -8px 24px -16px rgba(80,40,140,.5);padding-top:2px}
+nav.bar a{gap:0;align-content:center;line-height:1.15}
+nav.bar a .ic{display:block;font-size:20px;line-height:1;margin-bottom:3px;filter:grayscale(.6);opacity:.75;transition:transform .15s}
+nav.bar a.on{box-shadow:none;color:var(--na)}
+nav.bar a.on .ic{filter:none;opacity:1;transform:scale(1.15)}
+nav.bar a[data-v=candidats]{--na:var(--c-vi)}nav.bar a[data-v=comparer]{--na:var(--c-tu)}nav.bar a[data-v=pro]{--na:var(--c-or)}nav.bar a[data-v=sondages]{--na:var(--c-ro)}nav.bar a[data-v=agenda]{--na:var(--c-bl)}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap row">
-  <div><h1>Présidentielle 2027</h1><p>Les candidats, sans parti pris. Infos vérifiées au 3 décembre 2026.</p></div>
+  <div><h1><span class="k">Présidentielle</span><span class="yr">2027</span></h1><p>Les candidats, sans parti pris. Infos vérifiées au 3 décembre 2026.</p></div>
   <div class="count"><b id="jj">J-…</b><span>avant le 1er tour, 18 avril</span></div>
 </div></header>
 
@@ -192,11 +243,11 @@ nav.bar a.on{color:var(--ink);box-shadow:inset 0 3px 0 var(--ink)}
 </main>
 
 <nav class="bar" aria-label="Navigation">
-  <a href="#candidats" data-v="candidats">Candidats</a>
-  <a href="#comparer" data-v="comparer">Comparer</a>
-  <a href="#pro" data-v="pro">Éco & IA</a>
-  <a href="#sondages" data-v="sondages">Sondages</a>
-  <a href="#agenda" data-v="agenda">Agenda</a>
+  <a href="#candidats" data-v="candidats"><span class="ic" aria-hidden="true">👥</span>Candidats</a>
+  <a href="#comparer" data-v="comparer"><span class="ic" aria-hidden="true">⚖️</span>Comparer</a>
+  <a href="#pro" data-v="pro"><span class="ic" aria-hidden="true">💼</span>Éco & IA</a>
+  <a href="#sondages" data-v="sondages"><span class="ic" aria-hidden="true">📊</span>Sondages</a>
+  <a href="#agenda" data-v="agenda"><span class="ic" aria-hidden="true">📅</span>Agenda</a>
 </nav>
 
 <script src="data.js"></script>
