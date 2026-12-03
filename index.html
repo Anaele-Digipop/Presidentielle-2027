@@ -108,6 +108,13 @@ h2.sh{font-size:22px;margin:28px 0 10px}
 .how{border-left:3px solid var(--ink);padding:8px 12px;margin:8px 0;font-size:14px;background:var(--paper)}
 .grplab{font:600 12px Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:12px 0 0}
 .grplab+.tabs{margin-top:6px}
+.inst{position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:6;background:#111;color:#fff;padding:12px 14px;display:none;gap:12px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);font-size:14px;line-height:1.4}
+.inst.on{display:flex}
+.inst img{width:40px;height:40px;flex:none;border-radius:9px}
+.inst div{flex:1}
+.inst b{display:block;font-size:15px}
+.inst .go{flex:none;min-height:40px;padding:0 14px;background:var(--hi);color:#111;border:0;font:700 14px Inter,sans-serif;cursor:pointer}
+.inst .x{flex:none;background:none;border:0;color:#bbb;font-size:22px;min-width:40px;min-height:40px;cursor:pointer}
 .kv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;font-size:14px;margin:8px 0}
 .kv span:nth-child(even){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .warn{background:var(--hi);color:var(--hiInk);padding:12px 14px;font-size:14px;margin:12px 0}
@@ -339,6 +346,28 @@ function route(){
 }
 addEventListener('hashchange',route);route();
 }
+</script>
+<div class="inst" id="inst" role="dialog" aria-label="Installer l'application"><img src="icons/icon-192.png" alt=""><div><b>Installer l'app</b><span id="instTxt"></span></div><button class="go" id="instGo" hidden>Installer</button><button class="x" id="instX" aria-label="Fermer">×</button></div>
+<script>
+// Bandeau d'installation : une seule fois, jamais dans l'app déjà installée ni dans l'aperçu claude.ai
+(function(){
+ var box=document.getElementById('inst'),txt=document.getElementById('instTxt'),go=document.getElementById('instGo'),ua=navigator.userAgent;
+ var standalone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone;
+ var seen=false;try{seen=localStorage.getItem('p27inst')==='1'}catch(_){}
+ if(standalone||seen||/claude/.test(location.hostname)||window.top!==window)return;
+ function close(){box.classList.remove('on');try{localStorage.setItem('p27inst','1')}catch(_){}}
+ document.getElementById('instX').onclick=close;
+ var ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ var inApp=/FBAN|FBAV|Instagram|WhatsApp|LinkedInApp|Line\/|MicroMessenger|GSA\//.test(ua);
+ if(ios){
+  txt.textContent=inApp?" Ouvrez d'abord cette page dans Safari (menu ··· ou boussole), puis Partager ⬆︎ → « Sur l'écran d'accueil ».":(/CriOS|FxiOS|EdgiOS/.test(ua)?" Ouvrez cette page dans Safari, puis Partager ⬆︎ → « Sur l'écran d'accueil ».":" Touchez Partager ⬆︎ en bas de l'écran, puis « Sur l'écran d'accueil ».");
+  setTimeout(function(){box.classList.add('on')},2500);return;
+ }
+ window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();var ev=e;txt.textContent=" Une icône sur votre écran d'accueil, en plein écran, même hors connexion.";go.hidden=false;
+  go.onclick=function(){ev.prompt();ev.userChoice.finally(close)};box.classList.add('on')});
+ if(/Android/.test(ua)){setTimeout(function(){if(!box.classList.contains('on')){txt.textContent=inApp?" Ouvrez cette page dans Chrome, puis menu ⋮ → « Installer l'application ».":" Menu ⋮ en haut à droite → « Installer l'application ».";box.classList.add('on')}},4000)}
+ window.addEventListener('appinstalled',close);
+})();
 </script>
 <script>
 // App installable : mise en cache hors connexion (inactive dans l'aperçu claude.ai)
