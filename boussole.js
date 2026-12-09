@@ -1,4 +1,4 @@
-// Boussole électorale — état au 3 décembre 2026.
+// Boussole électorale — état au 9 décembre 2026.
 // Chaque question est une proposition concrète. Pour chaque candidat : [position, thème, index de la mesure dans sa fiche]
 // 4e élément facultatif : précision affichée (ex. position ancienne)
 // position 1 = propose / soutient, -1 = s'y oppose. Aucune position n'est attribuée sans mesure publiée et sourcée.
@@ -11,7 +11,7 @@ const BQ=[
  ["nuc","Construire de nouveaux réacteurs nucléaires","Écologie & énergie",{philippe:[1,"env",0],zemmour:[1,"env",0],roussel:[1,"env",0,"position de sa campagne 2022"],melenchon:[-1,"env",0]}],
  ["smic","Augmenter fortement le Smic","Économie",{melenchon:[1,"eco",0],roussel:[1,"eco",0,"programme 2022, celui de 2027 n'est pas publié"]}],
  ["fonct","Supprimer des postes de fonctionnaires pour réduire la dépense","Économie",{attal:[1,"eco",0],philippe:[1,"eco",1],lisnard:[1,"eco",1]}],
- ["prop","Élire les députés à la proportionnelle","Institutions",{lepen:[1,"inst",0],melenchon:[1,"inst",0]}],
+ ["prop","Élire les députés à la proportionnelle","Institutions",{lepen:[1,"inst",0],melenchon:[1,"inst",0],glucksmann:[1,"inst",1]}],
  ["prison","Plus de places de prison et des peines planchers","Sécurité & justice",{philippe:[1,"secu",0],lisnard:[1,"secu",0],retailleau:[1,"secu",0]}],
  ["herit","Taxer davantage les très gros héritages et patrimoines","Économie",{glucksmann:[1,"eco",0],melenchon:[1,"eco",0]}],
  ["35h","Assouplir ou dépasser les 35 heures","Économie",{philippe:[1,"eco",1],riner:[1,"eco",0]}],

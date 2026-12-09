@@ -1,4 +1,4 @@
-// Données de l'app Présidentielle 2027 — état au 3 décembre 2026
+// Données de l'app Présidentielle 2027 — état au 9 décembre 2026
 const U={
  lcpList:"https://www.lcp.fr/index%2ephp/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
  lcpRet:"https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
@@ -14,7 +14,15 @@ const U={
  lcpTonLfi:"https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean",
  gazEco:"https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne",
  ajZem:"https://aljazeera.com/news/2026/11/10/french-far-right-author-zemmour-launches-second-presidential-bid",
- lcpRet2:"https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65"
+ lcpRet2:"https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65",
+ lcpAt74:"https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
+ gazAtDil:"https://www.lagazettefrance.fr/article/presidentielle-2027-les-dilemmes-de-gabriel-attal",
+ toiGl:"https://fr.timesofisrael.com/glucksmann-promet-un-chemin-pour-eviter-un-second-tour-suicidaire-entre-rn-et-lfi/",
+ dhLis:"https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/",
+ lcpAcc:"https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+ cdjDates:"https://leclubdesjuristes.com/en-bref/dates-des-elections-presidentielles-de-2027-vers-de-nouvelles-consultations-18972",
+ lcpRinDep:"https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
+ dhRin:"https://www.dhnet.be/dernieres-depeches/2026/11/25/au-salon-des-maires-teddy-riner-retrouve-la-foule-et-la-polemique-W23V2EEC5NBYZI5DOTRMCIVLQ4/"
 };
 const L=(u)=>({t:"LCP",u}),P=(u)=>({t:"Public Sénat",u}),E=(u)=>({t:"Europe 1",u});
 const W=(n)=>({t:"Wikipédia",u:"https://fr.wikipedia.org/wiki/"+n});
@@ -42,12 +50,14 @@ const C=[
  statusSrc:X("Le Temps","https://www.letemps.ch/monde/en-france-gabriel-attal-propose-d-organiser-une-primaire-des-democrates"),
  prog:{
   eco:[["Plan présenté le 2 juillet 2026 : 100 000 postes de fonctionnaires d'État en moins (hors Éducation, Intérieur, Justice et Armées), effort de 120 à 150 Md€ sur dix ans, zéro déficit en 2037 sans hausse d'impôts.",X("Info.fr","https://info.fr/plan-attal-100000-postes-fonctionnaires-supprimes-zero-deficit/")],
-       ["« Année blanche » en 2028 : gel des prestations sociales, sauf pour les petites retraites.",X("Info.fr",U.infoAt)]],
+       ["« Année blanche » en 2028 : gel des prestations sociales, sauf pour les petites retraites.",X("Info.fr",U.infoAt)],
+       ["Livret de 74 propositions (2 décembre 2026) : suppression de la CSG sur les revenus du travail, avec un gain pouvant aller jusqu'à 270 € nets par mois selon les cas, et 150 Md€ d'économies sur le quinquennat.",X("La Gazette France / AFP",U.gazAtDil)]],
   ret:[["Supprimer l'âge légal et fonder le système sur la durée de cotisation, avec une dose de capitalisation.",L(U.lcpRet)]],
   imm:[["Accueillir moins d'immigrés, donner la priorité à l'immigration de travail et durcir les conditions du regroupement familial.",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/attal-veut-une-immigration-plus-faible-et-axee-sur-le-travail")]],
   inst:[["Une règle d'or budgétaire inscrite dans la Constitution par référendum, espéré au premier semestre 2027.",X("Info.fr",U.infoAt)]],
   edu:[["Certificat d'études à l'entrée en 6e, année passerelle pour les élèves en difficulté, brevet obligatoire pour entrer en seconde.",P(U.psEcole)],
-       ["Enseignants : +200 € nets par mois, jusqu'à +500 € en milieu de carrière ; loi de programmation pilotée par un ministre en poste cinq ans.",P(U.psEcole)]]
+       ["Enseignants : +200 € nets par mois, jusqu'à +500 € en milieu de carrière ; loi de programmation pilotée par un ministre en poste cinq ans.",P(U.psEcole)]],
+  soc:[["1 000 € versés à chaque naissance sur un compte épargne-retraite.",X("La Gazette France / AFP",U.gazAtDil)]]
  },
  bio:[["Ancien ministre de l'Éducation nationale (2023), puis Premier ministre de janvier à septembre 2024, le plus jeune de la Ve République.",W("Gabriel_Attal")],
   ["Secrétaire général de Renaissance, député des Hauts-de-Seine.",W("Gabriel_Attal")],
@@ -56,7 +66,8 @@ const C=[
   ["Céline Géraud","Journaliste et ex-judokate, responsable de la communication et du porte-parolat.",L("https://lcp.fr/index%2ephp/actualites/presidentielle-gabriel-attal-presente-son-equipe-de-campagne-et-promet-de-ne-pas-faire")]],
  justice:[],
  polem:[],
- news:[["19 nov. 2026","Reconnaît ne pas avoir « convaincu » les Français « à ce stade » et cherche des « solutions » pour éviter un second tour Le Pen–Mélenchon.",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/attal-admet-qu-il-n-a-pas-convaincu-a-ce-stade-de-la-campagne")],
+ news:[["2 déc. 2026","Présente un livret de 74 propositions (« Prenons un temps d'avance »). Se donne « jusqu'à Noël » pour décider d'un mode de départage entre candidats de la droite et du centre ; à défaut, il proposera une réunion en janvier aux candidats qui ne veulent « ni du RN, ni de LFI ».",L(U.lcpAt74)],
+  ["19 nov. 2026","Reconnaît ne pas avoir « convaincu » les Français « à ce stade » et cherche des « solutions » pour éviter un second tour Le Pen–Mélenchon.",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/attal-admet-qu-il-n-a-pas-convaincu-a-ce-stade-de-la-campagne")],
   ["10 oct. 2026","Premier meeting régional à Lyon, devant environ 2 000 personnes.",X("Institut Montaigne","https://institutmontaigne.org/expressions/paroles-de-candidats-gabriel-attal-joue-la-jeunesse")],
   ["21 août 2026","De nouveau ciblé par des campagnes de désinformation russes.",L("https://lcp.fr/index%2ephp/motcle/gabriel-attal-574")]]},
 
@@ -80,14 +91,16 @@ const C=[
  prog:{
   eco:[["Augmenter les salaires nets d'environ 15 Md€, financés par une taxe sur le 1 % des plus gros héritages.",P(U.psGlFisc)],
        ["Contribution exceptionnelle de 5 %, une seule année, sur les patrimoines de plus de 100 M€ (50 Md€ attendus), taxe européenne sur les superprofits pétroliers et gaziers.",P(U.psGl200)],
-       ["Livret de souveraineté écologique et sociale : fusion du livret A et du LDDS, plafond doublé, taux de 2,5 %.",P(U.psGl200)]],
+       ["Livret de souveraineté écologique et sociale : fusion du livret A et du LDDS, plafond doublé, taux de 2,5 %.",P(U.psGl200)],
+       ["Hausse de 80 à 150 € par mois pour les salariés gagnant moins de 4 000 €, dès le 1er septembre 2027, par une baisse de la CSG financée par une contribution sur les très gros héritages (meeting du 6 décembre 2026).",X("AFP / Times of Israël",U.toiGl)]],
   ret:[["Abroger la réforme de 2023 sans revenir à 60 ans : départ plus tôt pour les carrières hachées ou pénibles, plus tard pour les personnes en bonne santé.",L(U.lcpRet)]],
   imm:[["Convention citoyenne tirée au sort sur l'immigration, dont les propositions seraient débattues et votées par le Parlement.",P(U.psGlFisc)]],
   secu:[["Veut faire de la sécurité un axe majeur de la gauche. Mesures détaillées à venir.",L("https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme")]],
   env:[["Plan des « 100 premiers jours » (9 novembre 2026) : 200 Md€ d'investissements engagés dès le début du quinquennat pour sortir des énergies fossiles.",P(U.psGl200)],
        ["Leasing social : 1 million de voitures électriques à 100 €/mois sur cinq ans pour les actifs sous 2 000 € net ; chèque énergie de 500 € pour 6 millions de familles et de 200 € pour 10 millions d'autres.",P(U.psGl200)],
        ["Un million de pompes à chaleur à tarif social, Pass mobilité à 1 €/jour pour les moins de 25 ans.",P(U.psGl200)]],
-  inst:[["Inscrire la « République écologique » à l'article 1er de la Constitution et voter une loi de programmation écologique.",P(U.psGl200)]],
+  inst:[["Inscrire la « République écologique » à l'article 1er de la Constitution et voter une loi de programmation écologique.",P(U.psGl200)],
+        ["Instaurer la proportionnelle aux législatives, à voter avant toute dissolution de l'Assemblée.",X("AFP / Times of Israël",U.toiGl)]],
   int:[["Pro-européen. A déclaré en février 2026 que les États-Unis de Donald Trump ne sont pas un allié de la France.",X("Reuters","https://www.internazionale.it/ultime-notizie-reuters/2026/02/24/trump-s-us-is-not-an-ally-of-france-says-french-presidential-hopeful")]],
   edu:[["Plan de 5 ans pour l'école publique (salaires des enseignants, classes moins chargées en primaire, rénovation) et service civique obligatoire de 10 mois.",P(U.psGlFisc)]]
  },
@@ -95,13 +108,15 @@ const C=[
   ["Conseiller du président géorgien Mikheïl Saakachvili au début des années 2010.",W("Raphaël_Glucksmann")],
   ["Cofondateur de Place publique en 2018, député européen depuis 2019.",W("Raphaël_Glucksmann")],
   ["Tête de liste PS–Place publique aux européennes de 2024 : 13,8 %, troisième derrière Jordan Bardella et Valérie Hayer.",X("Sud Radio","https://www.sudradio.fr/sud-radio/presidentielle-2027-raphael-glucksmann-un-candidat-aux-mille-parcours")]],
- team:[["Yannick Jadot","Sénateur, a présenté à ses côtés le plan des 100 premiers jours.",P(U.psGl200)],
+ team:[["Yannick Jadot","Sénateur, a présenté à ses côtés le plan des 100 premiers jours. A quitté Les Écologistes le 19 novembre 2026 et cofondé « Écologistes et Démocrates », qui soutient sa candidature.",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/jadot-et-iordanoff-en-rupture-avec-tondelier-creent-un-nouveau-parti-ecologiste")],
   ["Olivier Faure","Premier secrétaire du PS, battu à la primaire (14 %).",P("https://www.publicsenat.fr/actualites/politique/ce-soir-la-bataille-de-france-commence-apres-sa-victoire-a-la-primaire-de-la-gauche-raphael-glucksmann-assure-que-rien-ne-le-fera-l")],
   ["Boris Vallaud","Président du groupe socialiste à l'Assemblée nationale.",E("https://www.europe1.fr/politique/en-direct-marine-le-pen-condamnee-la-campagne-pour-la-presidentielle-de-la-cheffe-de-file-du-rn-commence-des-ce-soir-967578")]],
  justice:[],
  polem:[["Octobre 2026","Pendant la primaire, des propos sur Ségolène Royal (« danse du ventre à Macron ») sont jugés sexistes. Il se dit « désolé » tout en contestant tout sexisme.",L("https://lcp.fr/actualites/danse-du-ventre-a-macron-glucksmann-se-dit-desole-face-a-royal-mais-conteste-tout")],
   ["Mai 2026","Fuite d'une note interne de son équipe décrivant des « personas » d'électeurs. Il la récuse, la qualifiant de note volée sans valeur politique.",X("Sud Radio","https://www.sudradio.fr/la-biographie-et-le-cv-de-raphael-glucksmann")]],
- news:[["20 nov. 2026","Meeting de campagne à Bordeaux.",X("Sud Radio / AFP","https://www.sudradio.fr/societe/presidentielle-ruffin-renonce-le-paysage-se-clarifie-a-gauche")],
+ news:[["6 déc. 2026","Meeting à Paris (12 000 personnes selon son équipe). Annonce une hausse des bas et moyens salaires au 1er septembre 2027 et un programme complet pour janvier ; dit vouloir éviter un second tour RN–LFI.",X("AFP / Times of Israël",U.toiGl)],
+  ["1er déc. 2026","Qualifie l'accord LFI–Écologistes de « clarification bienvenue » et dénonce une « compromission ».",P("https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi")],
+  ["20 nov. 2026","Meeting de campagne à Bordeaux.",X("Sud Radio / AFP","https://www.sudradio.fr/societe/presidentielle-ruffin-renonce-le-paysage-se-clarifie-a-gauche")],
   ["9 nov. 2026","Présente avec Yannick Jadot son plan des 100 premiers jours (200 Md€).",P(U.psGl200)],
   ["26 oct. 2026","Se dit victime d'une « campagne de harcèlement » de LFI.",L("https://www.lcp.fr/index%2Ephp/actualites/absence-dans-les-manifestations-raphael-glucksmann-dit-etre-victime-d-une-campagne-de")],
   ["Été 2026","Dénonce une opération de désinformation russe le visant, avec des deepfakes.",X("Sud Radio / AFP","https://www.sudradio.fr/societe/glucksmann-vise-par-une-operation-russe-de-destabilisation-a-huit-mois-de-la-presidentielle")]]},
@@ -153,15 +168,20 @@ const C=[
   secu:[["20 000 places de prison, perpétuité réelle, exécution intégrale des peines, levée de l'excuse de minorité pour les crimes de sang ; parents de mineurs délinquants financièrement responsables.",X("L'Essentiel de l'éco",U.ecoLis)]],
   inst:[["Retour du septennat, article 11 élargi (immigration, école, justice, dépense publique), référendum d'initiative populaire effectif.",X("L'Essentiel de l'éco",U.ecoLis)],
         ["Conseil constitutionnel limité à la lettre de la Constitution ; carte administrative réduite à trois niveaux (État, une cinquantaine de provinces, communes).",X("L'Essentiel de l'éco",U.ecoLis)]],
-  edu:[["Fin de la carte scolaire au moins en ville, remise en cause du collège unique, nouveaux enseignants recrutés comme contractuels.",X("L'Essentiel de l'éco",U.ecoLis)]],
-  soc:[["Fusion des aides en une allocation sociale unique, plafonnée à un pourcentage du Smic.",X("L'Essentiel de l'éco",U.ecoLis)]]
+  edu:[["Fin de la carte scolaire au moins en ville, remise en cause du collège unique, nouveaux enseignants recrutés comme contractuels.",X("L'Essentiel de l'éco",U.ecoLis)],
+       ["Remplacer la carte scolaire par un « chèque-éducation ».",X("DH / AFP",U.dhLis)]],
+  soc:[["Fusion des aides en une allocation sociale unique, plafonnée à un pourcentage du Smic.",X("L'Essentiel de l'éco",U.ecoLis)],
+       ["Mettre la Sécurité sociale en concurrence avec des organismes privés.",X("DH / AFP",U.dhLis)]]
  },
  bio:[["Maire de Cannes depuis 2014.",X("ÉlyséeScope","https://www.elyseescope.com/candidat/david-lisnard")],
   ["Président de l'Association des maires de France depuis 2021, réélu fin novembre 2026.",X("L'Essentiel de l'éco",U.ecoLis)],
   ["Fondateur de Nouvelle Énergie (2021), qu'il préside.",X("Votons 2027","https://votons-2027.fr/candidats/lisnard")]],
- team:[["Alexandra Martin","Députée des Alpes-Maritimes, secrétaire générale de Nouvelle Énergie.",W("Alexandra_Martin")]],
+ team:[["Alexandra Martin","Députée des Alpes-Maritimes, secrétaire générale de Nouvelle Énergie.",W("Alexandra_Martin")],
+  ["Nicolas Metzdorf","Député, issu du camp présidentiel, a annoncé son soutien le 6 décembre 2026.",X("DH / AFP",U.dhLis)]],
  justice:[],polem:[],
  news:[["13 déc. 2026","À venir : rassemblement des militants de Nouvelle Énergie à Lyon.",X("L'Essentiel de l'éco",U.ecoLis)],
+  ["10 déc. 2026","À venir : invité de « L'heure de vérité » sur France 2.",X("DH / AFP",U.dhLis)],
+  ["5-7 déc. 2026","Visé par plusieurs adversaires (Jean-Luc Mélenchon, Dominique de Villepin, François Bayrou, Bruno Retailleau, Olivier Faure). Guillaume Kasbarian, proche de Gabriel Attal, juge son projet « authentiquement libéral et réformateur ».",X("DH / AFP",U.dhLis)],
   ["23-25 nov. 2026","Réélu à la présidence de l'AMF.",X("L'Essentiel de l'éco",U.ecoLis)],
   ["12 nov. 2026","Crédité de 10 à 12 % d'intentions de vote par OpinionWay.",X("L'Essentiel de l'éco",U.ecoLis)],
   ["17 juin 2026","Présente sa réforme institutionnelle à Bayeux.",X("L'Essentiel de l'éco",U.ecoLis)]]},
@@ -180,7 +200,8 @@ const C=[
        ["Conscription écologique obligatoire, payée au Smic, pour les moins de 25 ans ; interdiction des vols de nuit entre 23 h et 6 h.",L(U.lcpMel)]],
   inst:[["6e République par référendum (article 11), proportionnelle aux législatives, suppression du 49.3, pétitions de plus de 500 000 signatures débattues à l'Assemblée.",L(U.lcpMel)]],
   int:[["Sortie du commandement intégré de l'Otan puis de l'Otan, refus des 5 % du PIB pour la défense, « désobéissance » aux règles européennes jugées bloquantes.",L(U.lcpMel)],
-       ["Ukraine : cessez-le-feu, retrait des troupes russes et négociations de paix.",L(U.lcpMel)]],
+       ["Ukraine : cessez-le-feu, retrait des troupes russes et négociations de paix.",L(U.lcpMel)],
+       ["Accord avec Les Écologistes (1er décembre 2026) : réaffirme l'« intangibilité » des frontières de l'Ukraine, soutien financier et livraisons d'armes ; sortie graduelle de l'Otan après un vote de l'Assemblée nationale.",L(U.lcpAcc)]],
   soc:[["IA : interdire les IA qui simulent une relation affective, autorité de contrôle des IA « à haut risque ».",L(U.lcpMel)]]
  },
  bio:[["Professeur, puis élu socialiste : sénateur de l'Essonne, ministre délégué à l'Enseignement professionnel (2000-2002) dans le gouvernement Jospin.",W("Jean-Luc_Mélenchon")],
@@ -195,7 +216,9 @@ const C=[
   ["Assistants au Parlement européen","Un rapport de l'Olaf (2021) a relevé des « manquements » dans la gestion de ses assistants. Deux anciens assistants ont été placés sous le statut de témoin assisté.",E("https://www.europe1.fr/node/670455")]],
  polem:[["Février-mars 2026","Accusé d'antisémitisme après un jeu de mots sur le nom d'Epstein, puis sur celui de Raphaël Glucksmann. Il nie ces accusations et s'est excusé d'avoir « déformé par erreur » le nom de son rival.",X("La Libre / AFP","https://www.lalibre.be/dernieres-depeches/2026/03/02/melenchon-compare-a-jean-marie-le-pen-sexcuse-davoir-deforme-par-erreur-le-nom-de-glucksmann-JGXG3MHL5JGQ5NWZRCV3M4LLTY/")],
   ["Décembre 2026","L'accord avec les Écologistes est dénoncé par Yannick Jadot comme une « allégeance » ; LFI parle d'un « projet d'accord historique ».",L(U.lcpTonLfi)]],
- news:[["30 nov. 2026","Les Écologistes annoncent une coalition « gouvernementale, programmatique, législative » avec LFI et des candidatures communes aux législatives (« Union populaire pour la 6ème République »).",L(U.lcpTonLfi)],
+ news:[["5 déc. 2026","Meeting au Havre (4 000 personnes dans la salle et 6 000 dehors selon les organisateurs). Appelle LFI à « impérativement élargir » sa base électorale et dénonce un « alignement » entre Marine Le Pen et David Lisnard.",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting")],
+  ["1er déc. 2026","Publication de l'accord LFI–Écologistes (13 pages) : 95 circonscriptions réservées aux écologistes aux législatives, Premier ministre issu de LFI, financement et parrainages apportés par les écologistes.",L(U.lcpAcc)],
+  ["30 nov. 2026","Les Écologistes annoncent une coalition « gouvernementale, programmatique, législative » avec LFI et des candidatures communes aux législatives (« Union populaire pour la 6ème République »).",L(U.lcpTonLfi)],
   ["6-7 nov. 2026","Publie la 5e édition de « L'Avenir en commun » (1 069 mesures, dont 238 nouvelles) et tient une convention au Bourget.",P("https://www.publicsenat.fr/actualites/politique/presidentielle-2027-avec-la-nouvelle-france-jean-luc-melenchon-fait-de-lecologie-la-cle-de-voute-de-son-programme")],
   ["Début 2027","Chiffrage du programme annoncé.",X("24matins","https://www.24matins.fr/melenchon-devoile-un-programme-massif-sans-chiffrage-a-ce-stade-1423789")]]},
 
@@ -226,6 +249,7 @@ const C=[
   ["Nouvelle enquête préliminaire (parquet du Havre)","Confirmée le 24 novembre 2026 après un signalement pour détournement de fonds publics à la communauté urbaine du Havre. Distincte de la précédente. Il se dit « pas du tout inquiet ».",X("Euronews","https://fr.euronews.com/2026/11/24/france-edouard-philippe-vise-par-de-nouveaux-soupcons-de-detournement-de-fonds-de-publics")]],
  polem:[["Novembre 2026","Bruno Retailleau et d'autres relancent l'idée d'une primaire de la droite et du centre, à laquelle il reste opposé.",X("DH / AFP","https://www.dhnet.be/dernieres-depeches/2026/11/04/primaire-a-droite-et-au-centre-retailleau-remet-la-pression-sur-philippe-C25CTRDLU5AMRJLJ2B5SM5QT6Q/")]],
  news:[["24 janv. 2027","À venir : grande réunion publique de campagne à Arras.",L("https://www.lcp.fr/index%2Ephp/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa")],
+  ["3 déc. 2026","Juge que le second quinquennat d'Emmanuel Macron « sera le plus raté de la cinquième République » (vidéo pour le média Le Crayon) ; reconnaît avoir lui-même « raté des choses ».",L("https://lcp.fr/actualites/le-plus-rate-de-la-ve-republique-le-jugement-severe-d-edouard-philippe-sur-le-second")],
   ["18 nov. 2026","Présente le « volume 1 » de son programme (142 propositions). Plan de finances publiques annoncé, volume 2 début 2027.",L("https://www.lcp.fr/index%2Ephp/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa")],
   ["5 juil. 2026","Premier grand meeting à l'Adidas Arena de Paris, devant 5 000 personnes.",E("https://www.europe1.fr/node/966771")]]},
 
@@ -265,7 +289,9 @@ const C=[
  justice:[],
  polem:[["Avril 2026","Lettre ouverte à Emmanuel Macron, qui avait qualifié de « mabouls » les partisans de la fermeté envers l'Algérie. Il dit avoir été empêché d'agir sur ce dossier.",E("https://www.europe1.fr/node/929705")],
   ["2026","Critique une justice qu'il juge « politisée » et « très syndicale », qu'il veut réformer par référendum.",P("https://www.publicsenat.fr/actualites/politique/affaire-lyhanna-bruno-retailleau-juge-que-gerald-darmanin-a-fait-son-travail-et-met-en-cause-une-forme-de-laxisme-dans-linstitution-judiciaire")]],
- news:[["4 nov. 2026","Relance l'idée d'une primaire pour un candidat unique de la droite et du centre.",X("DH / AFP","https://www.dhnet.be/dernieres-depeches/2026/11/04/primaire-a-droite-et-au-centre-retailleau-remet-la-pression-sur-philippe-C25CTRDLU5AMRJLJ2B5SM5QT6Q/")],
+ news:[["7 déc. 2026","Se démarque de David Lisnard : « je ne propose pas de privatiser la Sécurité sociale ».",X("DH / AFP",U.dhLis)],
+  ["4 déc. 2026","Écrit aux membres du Conseil constitutionnel pour demander la modification des dates de la présidentielle.",X("Le Club des juristes",U.cdjDates)],
+  ["4 nov. 2026","Relance l'idée d'une primaire pour un candidat unique de la droite et du centre.",X("DH / AFP","https://www.dhnet.be/dernieres-depeches/2026/11/04/primaire-a-droite-et-au-centre-retailleau-remet-la-pression-sur-philippe-C25CTRDLU5AMRJLJ2B5SM5QT6Q/")],
   ["15 oct. 2026","Propose un débat à Édouard Philippe pour « confronter nos projets ».",X("La Gazette France / AFP","https://www.lagazettefrance.fr/tag/presidentielle-2027")],
   ["12 oct. 2026","Présente un plan d'économies de 197 Md€.",L("https://lcp.fr/actualites/face-a-une-france-quasiment-en-faillite-bruno-retailleau-presente-un-plan-d-economies-de")]]},
 
@@ -277,13 +303,17 @@ const C=[
   eco:[["Réduire l'écart entre salaire brut et net, alléger les charges des entreprises, sortir du cadre rigide des 35 heures sans les supprimer. Dépenser moins et mieux plutôt que créer des impôts.",L(U.lcpRiner)]],
   ret:[["Juge une réforme « incontournable », veut garder la répartition et n'exclut pas une part de capitalisation.",L(U.lcpRiner)]],
   secu:[["Rétablir l'autorité de l'État et lutter contre l'insécurité dans la rue.",L(U.lcpRiner)]],
+  int:[["Opposé à l'envoi de troupes en Ukraine (« ce n'est pas notre guerre ») et à la poursuite de l'aide financière à Kiev (Salon des maires, 25 novembre 2026).",X("DH / AFP",U.dhRin)]],
   soc:[["Défend le vivre-ensemble ; a soutenu en 2024 le mouvement contre la vie chère dans les Outre-mer.",L(U.lcpRiner)]]
  },
  bio:[["Quintuple champion olympique de judo.",X("Brut / AFP","https://brut.media/fr/articles/france/politique/presidentielle-teddy-riner-annonce-sa-candidature")],
   ["N'exclut pas de participer aux JO de Los Angeles 2028 même s'il était élu, « si la fonction le permet ».",L("https://lcp.fr/index%2ephp/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920")],
   ["Avait exprimé en septembre 2026 son « angoisse » face à la montée de l'extrême droite.",X("Le Temps","https://www.letemps.ch/en/world/judoka-teddy-riner-icon-of-french-sport-enters-the-race-for-the-elysee")]],
- team:[],justice:[],polem:[],
- news:[["9 nov. 2026","Annonce sa candidature et met en ligne son site « La France qu'on veut ».",X("Mediaterranee","https://www.mediaterranee.com/0912026-presidentielle-2027-teddy-riner-candidat-pour-relever-la-france.html")]]},
+ team:[],justice:[],
+ polem:[["Novembre 2026","Ses propos sur l'Ukraine au Salon des maires suscitent des réactions : Saxo Bank arrête son sponsoring, l'Unicef France suspend sa mission d'ambassadeur, et un maire retire son parrainage.",X("DH / AFP",U.dhRin)]],
+ news:[["29 nov.-1er déc. 2026","Dit vouloir aller « au bout » de sa candidature (France 2). Plusieurs membres de son équipe partent (parrainages, relations presse, communication), en citant ses propos sur l'Ukraine.",L(U.lcpRinDep)],
+  ["25 nov. 2026","Au Congrès des maires, dit disposer d'« une centaine » de promesses de parrainages sur les 500 requises.",X("DH / AFP",U.dhRin)],
+  ["9 nov. 2026","Annonce sa candidature et met en ligne son site « La France qu'on veut ».",X("Mediaterranee","https://www.mediaterranee.com/0912026-presidentielle-2027-teddy-riner-candidat-pour-relever-la-france.html")]]},
 
 /* ---------------- ROUSSEL ---------------- */
 {id:"roussel",name:"Fabien Roussel",ini:"FR",party:"Parti communiste français",born:"Né en 1969",tag:"Déclaré",
@@ -296,7 +326,9 @@ const C=[
  bio:[["Secrétaire national du PCF depuis 2018.",W("Fabien_Roussel")],
   ["Candidat en 2022 : 2,28 %, un peu plus de 800 000 voix. LFI lui reproche d'avoir contribué à priver Jean-Luc Mélenchon du second tour.",L("https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389")]],
  team:[],justice:[],polem:[],
- news:[["11 sept. 2026","Lance sa campagne à la Fête de l'Humanité.",L("https://lcp.fr/actualites/presidentielle-a-la-fete-de-l-huma-fabien-roussel-au-defi-de-prouver-l-utilite-d-une")]]},
+ news:[["6 déc. 2026","Meeting à Avion (Pas-de-Calais) devant au moins 2 000 militants selon l'AFP ; écarte toute candidature commune avec LFI (« j'y serai jusqu'au bout »). Meetings annoncés à Paris en février et à Marseille en avril.",X("Sud Radio / AFP","https://www.sudradio.fr/societe/on-ira-jusquau-bout-au-meeting-de-fabien-roussel-le-camp-communiste-determine-a-garder-son-candidat")],
+  ["1er déc. 2026","Lettre ouverte aux électeurs qui « ne votent plus à gauche », s'abstiennent ou sont tentés par l'extrême droite.",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/presidentielle-sans-les-juger-roussel-cherche-a-convaincre-les-electeurs-qui-voteraient-rn")],
+  ["11 sept. 2026","Lance sa campagne à la Fête de l'Humanité.",L("https://lcp.fr/actualites/presidentielle-a-la-fete-de-l-huma-fabien-roussel-au-defi-de-prouver-l-utilite-d-une")]]},
 
 /* ---------------- TONDELIER ---------------- */
 {id:"tondelier",name:"Marine Tondelier",ini:"MT",party:"Les Écologistes",born:"Secrétaire nationale des Écologistes",tag:"En suspens (vote 10-13 déc.)",
@@ -335,7 +367,8 @@ const C=[
   ["Fonde La France humaniste en juin 2025 (devise : « justice sociale et ordre républicain »).",X("Afrique sur 7","https://www.afrique-sur7.fr/la-france-humaniste-parti-villepin-programme")]],
  team:[],justice:[],
  polem:[["Novembre 2026","Qualifie le RN et LFI de « deux ennemis complémentaires », tout en précisant ne pas les mettre « sur la même ligne ».",L("https://lcp.fr/index%2Ephp/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372")]],
- news:[["20 nov. 2026","Déclare sa candidature et publie 258 propositions.",L(U.lcpVil)],
+ news:[["1er déc. 2026","Estime que David Lisnard n'a « aucune chance de pouvoir arriver au pouvoir » et le range, avec Marine Le Pen et Jean-Luc Mélenchon, parmi les « trois figures populistes ».",L("https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver")],
+  ["20 nov. 2026","Déclare sa candidature et publie 258 propositions.",L(U.lcpVil)],
   ["Oct. 2026","45 % de bonnes opinions dans le baromètre Ifop-Fiducial, mais environ 1,5 % d'intentions de vote.",X("L'Essentiel de l'éco","https://lessentieldeleco.fr/9698-dominique-de-villepin-nouveau-candidat-du-en-meme-temps/")]]},
 
 /* ---------------- ZEMMOUR ---------------- */
@@ -345,7 +378,8 @@ const C=[
  prog:{
   imm:[["Expulser les étrangers condamnés et incarcérés, ainsi que les étrangers sans emploi depuis plus de six mois, même en situation régulière ; réduire de deux millions le nombre d'immigrés.",X("Al Jazeera",U.ajZem)]],
   env:[["Relance du nucléaire : six EPR d'ici 2035 et quatorze d'ici 2045 ; investissements massifs dans l'IA.",X("Techniques de l'ingénieur / AFP","https://www.techniques-ingenieur.fr/actualite/breves-afp/eric-zemmour-prepare-sa-candidature-et-appelle-a-un-vote-du-sursaut-163638/")]],
-  eco:[["Promet une forte réduction des dépenses publiques et des baisses d'impôts (détail chiffré à venir).",X("i24NEWS","https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-officialise-sa-candidature-a-l-election-presidentielle-2027")]]
+  eco:[["Promet une forte réduction des dépenses publiques et des baisses d'impôts (détail chiffré à venir).",X("i24NEWS","https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-officialise-sa-candidature-a-l-election-presidentielle-2027")]],
+  soc:[["Supprimer l'Arcom, protéger l'anonymat sur internet et libérer les chaînes de l'obligation de pluralisme (meeting de Toulon, 21 novembre 2026).",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/zemmour-se-pose-en-candidat-de-la-liberte-de-parler-face-au-totalitarisme-d-atmosphere")]]
  },
  bio:[["Journaliste, essayiste et chroniqueur ; fonde Reconquête en 2021.",X("Votons 2027","https://votons-2027.fr/candidats/zemmour")],
   ["Candidat en 2022 : quatrième du premier tour (7 %).",W("Éric_Zemmour")]],
@@ -386,16 +420,19 @@ const OUT=[
 ];
 
 const AG=[
+ ["9 déc. 2026","Emmanuel Macron demande au ministre de l'Intérieur de nouvelles consultations avec les candidats et les partis sur les dates de l'élection, actuellement fixées aux 18 avril et 2 mai 2027.",X("Le Club des juristes",U.cdjDates)],
  ["10-13 déc. 2026","Vote des adhérents écologistes : candidature Tondelier ou accord avec LFI pour soutenir Jean-Luc Mélenchon.",L(U.lcpTonLfi)],
  ["13 déc. 2026","Rassemblement des militants de Nouvelle Énergie (David Lisnard) à Lyon.",X("L'Essentiel de l'éco",U.ecoLis)],
  ["16 déc. 2026","Cour de cassation : audience sur les QPC dans le dossier de Marine Le Pen.",X("24matins","https://www.24matins.fr/le-pen-face-a-une-echeance-judiciaire-cle-avant-la-presidentielle-1422589")],
+ ["Avant Noël 2026","Échéance fixée par Gabriel Attal pour décider d'un mode de départage entre candidats de la droite et du centre.",L(U.lcpAt74)],
  ["Fin déc. 2026","Xavier Bertrand doit dire s'il est candidat.",L(U.lcpList)],
  ["Janv. 2027","Décision attendue de François Hollande ; volet institutions et volume 2 du programme d'Édouard Philippe.",L(U.lcpList)],
  ["24 janv. 2027","Réunion publique d'Édouard Philippe à Arras.",L("https://www.lcp.fr/index%2Ephp/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa")],
  ["Fin janv. 2027","Un vote interne à la droite et au centre est en négociation, sans Édouard Philippe à ce stade.",X("Le Temps","https://www.letemps.ch/en/world/france/while-his-camp-talks-primaries-edouard-philippe-sticks-to-his-line-and-rolls-out-his-platform")],
+ ["7 févr. 2027","Date limite de publication du décret de convocation des électeurs pour un premier tour le 18 avril.",X("Le Club des juristes","https://www.leclubdesjuristes.com/politique/presidentielle-de-2027-un-calendrier-electoral-sous-contraintes-constitutionnelles-18363/")],
  ["12 mars 2027","Date limite des 500 parrainages d'élus et d'inscription sur les listes électorales.",X("info.gouv.fr","https://www.info.gouv.fr/index.php/actualite/tout-ce-qu-il-faut-savoir-sur-l-election-presidentielle")],
  ["Printemps 2027","Le Conseil constitutionnel publie la liste officielle des candidats.",X("info.gouv.fr","https://www.info.gouv.fr/public/index.php/actualite/presidentielle-2027-date-a-retenir-et-informations-cles")],
  ["Début avr. 2027","Décision possible de la Cour de cassation sur le pourvoi de Marine Le Pen.",L("https://lcp.fr/actualites/pourvoi-de-marine-le-pen-la-cour-de-cassation-pourrait-etre-en-mesure-de-se-prononcer")],
- ["18 avr. 2027","Premier tour.",X("service-public.gouv.fr","https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr")],
- ["2 mai 2027","Second tour.",X("service-public.gouv.fr","https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr")]
+ ["18 avr. 2027","Premier tour (date retenue en juillet 2026, nouvelles consultations demandées le 9 décembre).",X("service-public.gouv.fr","https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr")],
+ ["2 mai 2027","Second tour (même réserve).",X("service-public.gouv.fr","https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr")]
 ];
