@@ -533,7 +533,7 @@ function bHTML(){
   ${answered<3?'<div class="warn">Répondez à au moins 3 questions (d\'accord ou pas d\'accord) pour obtenir un résultat.</div>':''}
   <div class="bres">${ok.map(s=>`<details><summary><b>${esc(s.c.name)}</b><span class="pc">${s.pct} %</span><span class="bar"><i style="width:${s.pct}%"></i></span><small>${s.a} accord${s.a>1?'s':''} sur ${s.k} sujets comparables · ${esc(s.c.party)}</small></summary><div class="bdet">${det(s)}<p><a href="#${s.c.id}">Voir la fiche complète ›</a></p></div></details>`).join('')}</div>
   ${few.length?`<p class="legend"><b>Pas assez de positions comparables avec vos réponses</b> (moins de ${BMIN}) : ${few.map(s=>esc(s.c.name)).join(', ')}. Cela reflète souvent un programme pas encore publié, pas une absence d'idées.</p>`:''}
-  <div class="how" style="margin-top:12px">Ce classement n'est pas une consigne de vote. Il ne couvre que ${n} sujets et les mesures publiées au 3 décembre 2026.</div>
+  <div class="how" style="margin-top:12px">Ce classement n'est pas une consigne de vote. Il ne couvre que ${n} sujets et les mesures publiées au 9 décembre 2026.</div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px"><button class="shareBtn" id="bRedo">↺ Recommencer</button>${shareBtn('boussole','Fais la boussole présidentielle 2027 : 2 minutes pour voir de quels programmes tu es proche 🧭','Inviter à la faire')}</div>`;
 }
 function drawB(){const el=document.getElementById('bBody');el.innerHTML=bHTML();
