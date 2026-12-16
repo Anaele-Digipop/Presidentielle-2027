@@ -58,7 +58,7 @@ const BIZ={
   energ:[[2,"Six EPR d'ici 2035, quatorze d'ici 2045.",S2.techZem]]},
  tondelier:{fisc:[[2,"ISF climatique et TVA verte.",X("La Gazette France / AFP",U.gazEco)]],
   energ:[[1,"Billets d'avion plus chers, train moins cher.",X("La Gazette France / AFP",U.gazEco)]]},
- roussel:{travail:[[1,"Programme 2027 non publié ; en 2022, hausse des salaires et du Smic et semaine de 32 heures.",S2.ps2022]],
+ roussel:{travail:[[2,"Smic à 2 200 € brut par mois et salaires indexés sur l'inflation.",X("Site de campagne, « En 20 mesures »",U.rousSite)]],
   energ:[[1,"Défend le nucléaire (position de sa campagne 2022).",S2.ps2022]]}
 };
 
