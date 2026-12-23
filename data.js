@@ -1,4 +1,4 @@
-// Données de l'app Présidentielle 2027 — état au 16 décembre 2026
+// Données de l'app Présidentielle 2027 — état au 23 décembre 2026
 const U={
  lcpList:"https://www.lcp.fr/index%2ephp/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
  lcpRet:"https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
@@ -40,7 +40,22 @@ const U={
  srLP:"https://www.sudradio.fr/societe/premiere-audience-mercredi-pour-marine-le-pen-devant-la-cour-de-cassation",
  e1LP:"https://www.europe1.fr/police-justice/la-cour-de-cassation-examine-la-recevabilite-des-questions-prioritaires-de-constitutionnalite-deposees-par-marine-le-pen-et-ses-coprevenus-1258751",
  om360:"https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
- dhRin:"https://www.dhnet.be/dernieres-depeches/2026/11/25/au-salon-des-maires-teddy-riner-retrouve-la-foule-et-la-polemique-W23V2EEC5NBYZI5DOTRMCIVLQ4/"
+ dhRin:"https://www.dhnet.be/dernieres-depeches/2026/11/25/au-salon-des-maires-teddy-riner-retrouve-la-foule-et-la-polemique-W23V2EEC5NBYZI5DOTRMCIVLQ4/",
+ lcpDates:"https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+ lcpLPcass:"https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
+ cdjLP:"https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/",
+ lcpCaz:"https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+ bourKes:"https://www.boursorama.com/actualite-economique/actualites/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann-dc6241afdbc4b28cd1da2cb59186c822",
+ bourMelG:"https://www.boursorama.com/actualite-economique/actualites/en-meeting-en-guadeloupe-melenchon-s-inquiete-de-la-bonne-tenue-de-la-presidentielle-6cad5787b46b1a0d07b60390305aacb1",
+ entRet:"https://entrevue.fr/politique/presidentielle-2027/presidentielle-bruno-retailleau-envisage-un-retrait-et-fixe-lecheance-a-fin/",
+ e1RetLis:"https://www.europe1.fr/politique/presidentielle-2027-vers-un-rapprochement-entre-bruno-retailleau-et-david-lisnard-1262621",
+ gazRetLis:"https://www.lagazettefrance.fr/article/presidentielle-david-lisnard-une-porte-de-sortie-inesperee-pour-retailleau",
+ e1LeMaire:"https://www.europe1.fr/politique/presidentielle-bruno-le-maire-renonce-et-defend-les-positions-de-lisnard-1262696",
+ ofPh19:"https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-en-campagne-edouard-philippe-promet-de-monter-le-son-notamment-face-a-la-montee-de-david-lisnard-77c722f2-fc52-11f1-ac39-07ca3283b1bc",
+ bfmRin:"https://fr.news.yahoo.com/info-bfmtv-teddy-riner-va-140304717.html",
+ entRin:"https://entrevue.fr/politique/presidentielle-2027/ma-determination-est-intacte-teddy-riner-reprend-sa-campagne/",
+ ofArt:"https://ouest-france.fr/politique/nathalie-arthaud/je-ne-vise-pas-lelysee-depuis-saint-brieuc-le-plan-de-combat-de-nathalie-arthaud-candidate-lutte-ouvriere-a-la-presidentielle-c9ae447e-fa59-11f1-8d3c-6c4c1e8f88a2",
+ polAct:"https://www.npolony.fr/actualites"
 };
 const L=(u)=>({t:"LCP",u}),P=(u)=>({t:"Public Sénat",u}),E=(u)=>({t:"Europe 1",u});
 const W=(n)=>({t:"Wikipédia",u:"https://fr.wikipedia.org/wiki/"+n});
@@ -62,7 +77,7 @@ const C=[
   ["Candidate en 2012, 2017 et 2022.",W("Nathalie_Arthaud")],
   ["Tête de liste LO aux européennes de 2019 (0,78 %).",X("Votons 2027","https://votons-2027.fr/candidats/arthaud")]],
  team:[],justice:[],polem:[],
- news:[["17 déc. 2026","À venir : réunion publique à Saint-Brieuc.",X("Ouest-France","https://www.ouest-france.fr/politique/lutte-ouvriere/presidentielle-2027-nathalie-arthaud-la-candidate-lutte-ouvriere-sera-en-meeting-a-saint-brieuc-le-17-decembre-382a794c-f70b-11f1-a42a-9e0dd52ecb90")],
+ news:[["17 déc. 2026","Réunion publique à Saint-Brieuc, devant une centaine de personnes : « Je ne vise pas l'Élysée », dit-elle, refusant de « gérer cette société capitaliste ».",X("Ouest-France",U.ofArt)],
   ["8 déc. 2026","Déplacement à Grenoble et meeting à Chambéry.",X("Travailleur alpin",U.taArt)],
   ["26 sept. 2026","Premier meeting de campagne à Paris.",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo")]]},
 
@@ -141,12 +156,16 @@ const C=[
  team:[["Karim Bouamrane","Maire PS de Saint-Ouen-sur-Seine, a retiré sa propre candidature et annoncé son soutien le 3 décembre 2026.",X("Toute l'Europe",U.touteEu)],
   ["Jérémie Iordanoff","Député, ex-membre des Écologistes, a rejoint sa campagne selon LCP.",L(U.lcpEco67)],
   ["Yannick Jadot","Sénateur, a présenté à ses côtés le plan des 100 premiers jours. A quitté Les Écologistes le 19 novembre 2026 et cofondé « Écologistes et Démocrates », qui soutient sa candidature.",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/jadot-et-iordanoff-en-rupture-avec-tondelier-creent-un-nouveau-parti-ecologiste")],
+  ["Bernard Cazeneuve","Ancien Premier ministre (La Convention), a renoncé à se présenter et officialisé son soutien le 18 décembre 2026 lors d'une conférence de presse commune à Paris.",L(U.lcpCaz)],
+  ["Amine Kessaci","Adjoint au maire de Marseille, a quitté Les Écologistes après l'accord avec LFI et annoncé son soutien le 22 décembre 2026. Samia Lakehal, elle aussi ex-membre des Écologistes, rejoint également sa campagne.",X("AFP / Boursorama",U.bourKes)],
   ["Olivier Faure","Premier secrétaire du PS, battu à la primaire (14 %).",P("https://www.publicsenat.fr/actualites/politique/ce-soir-la-bataille-de-france-commence-apres-sa-victoire-a-la-primaire-de-la-gauche-raphael-glucksmann-assure-que-rien-ne-le-fera-l")],
   ["Boris Vallaud","Président du groupe socialiste à l'Assemblée nationale.",E("https://www.europe1.fr/politique/en-direct-marine-le-pen-condamnee-la-campagne-pour-la-presidentielle-de-la-cheffe-de-file-du-rn-commence-des-ce-soir-967578")]],
  justice:[],
  polem:[["Octobre 2026","Pendant la primaire, des propos sur Ségolène Royal (« danse du ventre à Macron ») sont jugés sexistes. Il se dit « désolé » tout en contestant tout sexisme.",L("https://lcp.fr/actualites/danse-du-ventre-a-macron-glucksmann-se-dit-desole-face-a-royal-mais-conteste-tout")],
   ["Mai 2026","Fuite d'une note interne de son équipe décrivant des « personas » d'électeurs. Il la récuse, la qualifiant de note volée sans valeur politique.",X("Sud Radio","https://www.sudradio.fr/la-biographie-et-le-cv-de-raphael-glucksmann")]],
- news:[["6 déc. 2026","Meeting à Paris (12 000 personnes selon son équipe). Annonce une hausse des bas et moyens salaires au 1er septembre 2027 et un programme complet pour janvier ; dit vouloir éviter un second tour RN–LFI.",X("AFP / Times of Israël",U.toiGl)],
+ news:[["22 déc. 2026","En déplacement dans les quartiers Nord de Marseille, reçoit le soutien d'Amine Kessaci, qui quitte Les Écologistes le jour même.",X("AFP / Boursorama",U.bourKes)],
+  ["18 déc. 2026","Bernard Cazeneuve officialise son soutien lors d'une conférence de presse commune et appelle à un « large rassemblement ». Il salue une « bascule historique » et dit espérer que François Hollande rejoigne ce mouvement.",L(U.lcpCaz)],
+  ["6 déc. 2026","Meeting à Paris (12 000 personnes selon son équipe). Annonce une hausse des bas et moyens salaires au 1er septembre 2027 et un programme complet pour janvier ; dit vouloir éviter un second tour RN–LFI.",X("AFP / Times of Israël",U.toiGl)],
   ["3 déc. 2026","Le maire de Saint-Ouen, Karim Bouamrane, retire sa candidature et le soutient.",X("Toute l'Europe",U.touteEu)],
   ["1er déc. 2026","Qualifie l'accord LFI–Écologistes de « clarification bienvenue » et dénonce une « compromission ».",P("https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi")],
   ["20 nov. 2026","Meeting de campagne à Bordeaux.",X("Sud Radio / AFP","https://www.sudradio.fr/societe/presidentielle-ruffin-renonce-le-paysage-se-clarifie-a-gauche")],
@@ -181,11 +200,11 @@ const C=[
   ["Laurent Jacobelli","Député de Moselle, porte-parole de campagne depuis le 6 juillet 2026.",X("Info.fr","https://info.fr/tag/presidentielle-2027/")],
   ["Éric Ciotti","Allié (UDR), présent lors de la présentation budgétaire.",P("https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f")]],
  justice:[["Assistants parlementaires européens du FN","Condamnée en appel le 7 juillet 2026 pour détournement de fonds publics : 3 ans de prison dont 2 avec sursis (1 an ferme sous bracelet électronique), 100 000 € d'amende et 15 mois d'inéligibilité, ce qui lui permet d'être candidate. Elle s'est pourvue en cassation : la condamnation n'est pas définitive et la peine est suspendue.",X("Actu-Juridique","https://www.actu-juridique.fr/professions/situation-judiciaire-de-marine-le-pen-lorsque-les-avis-des-plus-hauts-magistrats-divergent/")],
-  ["Calendrier de la Cour de cassation","Audience du 16 décembre 2026 sur 11 questions prioritaires de constitutionnalité (QPC) déposées par Marine Le Pen et ses coprévenus ; le parquet général demande de ne pas les transmettre au Conseil constitutionnel. Décision attendue le 16 décembre en fin d'après-midi, non connue au moment de cette mise à jour. Sans transmission, le pourvoi serait examiné le 4 mars 2027, avec une décision début avril ; en cas de transmission, il ne le serait qu'après la présidentielle, selon Europe 1.",E(U.e1LP)],
+  ["Calendrier de la Cour de cassation","Le 16 décembre 2026, la Cour de cassation a refusé de transmettre au Conseil constitutionnel les onze questions prioritaires de constitutionnalité (QPC) de la défense, jugées « irrecevables » ou pas suffisamment « sérieuses ». Le pourvoi sera examiné à l'audience du 4 mars 2027, avec une décision attendue environ un mois plus tard, avant le premier tour. Marine Le Pen peut se désister de son pourvoi jusqu'à cette date.",L(U.lcpLPcass)],
   ["Diffamation envers la Cimade","Condamnation rendue définitive par la Cour de cassation, pour avoir accusé l'association d'organiser une filière d'immigration clandestine à Mayotte.",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/marine-le-pen-definitivement-condamnee-pour-diffamation-envers-la-cimade")]],
  polem:[["Juillet 2026","Gabriel Attal l'accuse de « faire pression » sur la Cour de cassation pour retarder sa décision. Son avocat répond que la Cour n'a pas à statuer plus vite que d'habitude.",E("https://www.europe1.fr/node/968340")],
   ["2026","Divergences internes sur les retraites : elle défend un retour vers 62 ans, Jordan Bardella insistait sur la durée de cotisation.",X("France Vote","https://www.france-vote.fr/actualites/programme-rn-2027")]],
- news:[["16 déc. 2026","Audience de la Cour de cassation sur les QPC de son dossier ; l'avocat général juge la question soulevée dépourvue de caractère sérieux. Décision attendue en fin d'après-midi.",X("Sud Radio / AFP",U.srLP)],
+ news:[["16 déc. 2026","La Cour de cassation refuse de transmettre ses onze QPC au Conseil constitutionnel ; son pourvoi sera examiné le 4 mars 2027. Elle déclare sur BFMTV qu'elle fera campagne « avec un boulet au pied » s'il s'agit de « sauver [son] pays ».",X("Le Club des juristes",U.cdjLP)],
   ["27 nov. 2026","Présente son projet pour les Outre-mer avec Jordan Bardella.",X("Outremers360",U.om360)],
   ["17 nov. 2026","Présente sa réforme des retraites avec Jordan Bardella.",P("https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen")],
   ["6 oct. 2026","Présente son programme budgétaire : 140 Md€ d'économies d'ici 2032.",L("https://lcp.fr/actualites/permis-de-conduire-gratuit-exoneration-d-impot-jusqu-a-30-ans-comment-le-rn-veut")]]},
@@ -223,7 +242,9 @@ const C=[
   ["Alain Madelin, Hervé Morin, Hervé Novelli","Anciens ministres, soutiens de longue date.",X("La Gazette France / AFP",U.gazLis)]],
  justice:[],
  polem:[["Décembre 2026","Au meeting de Lyon, il qualifie LFI de « plus dangereux et liberticide des extrémismes » et évoque la mort de Quentin Deranque. Manuel Bompard (LFI) l'accuse d'avoir « fait applaudir la mémoire d'un militant néonazi ».",X("La Gazette France / AFP",U.gazLis)]],
- news:[["13 déc. 2026","Meeting à Lyon devant environ 15 000 personnes selon l'AFP, première grande réunion publique de sa campagne.",X("La Gazette France / AFP",U.gazLis)],
+ news:[["22 déc. 2026","Bruno Le Maire renonce à se présenter et dit « partager le diagnostic » de David Lisnard, tout en jugeant que plusieurs de ses propositions ne sont « pas les bonnes ».",E(U.e1LeMaire)],
+  ["15 déc. 2026","Sur RTL, à propos de Bruno Retailleau : « Nous avons vocation à gouverner ensemble ».",X("La Gazette France / AFP",U.gazRetLis)],
+  ["13 déc. 2026","Meeting à Lyon devant environ 15 000 personnes selon l'AFP, première grande réunion publique de sa campagne.",X("La Gazette France / AFP",U.gazLis)],
   ["10 déc. 2026","Invité de « L'heure de vérité » sur France 2 ; déclare « Je ne gouvernerai jamais avec Marine Le Pen ».",X("Nouvelle Énergie (site du candidat)",U.neLis)],
   ["5-7 déc. 2026","Visé par plusieurs adversaires (Jean-Luc Mélenchon, Dominique de Villepin, François Bayrou, Bruno Retailleau, Olivier Faure). Guillaume Kasbarian, proche de Gabriel Attal, juge son projet « authentiquement libéral et réformateur ».",X("DH / AFP",U.dhLis)],
   ["23-25 nov. 2026","Réélu à la présidence de l'AMF.",X("L'Essentiel de l'éco",U.ecoLis)],
@@ -261,7 +282,9 @@ const C=[
  polem:[["Février-mars 2026","Accusé d'antisémitisme après un jeu de mots sur le nom d'Epstein, puis sur celui de Raphaël Glucksmann. Il nie ces accusations et s'est excusé d'avoir « déformé par erreur » le nom de son rival.",X("La Libre / AFP","https://www.lalibre.be/dernieres-depeches/2026/03/02/melenchon-compare-a-jean-marie-le-pen-sexcuse-davoir-deforme-par-erreur-le-nom-de-glucksmann-JGXG3MHL5JGQ5NWZRCV3M4LLTY/")],
   ["Décembre 2026","L'accord avec les Écologistes est dénoncé par Yannick Jadot comme une « allégeance » ; LFI parle d'un « projet d'accord historique ».",L(U.lcpTonLfi)],
   ["Décembre 2026","Mediapart révèle le 9 décembre qu'au moins six publications à caractère antisémite, complotiste ou d'extrême droite ont été relayées entre juin et septembre sur ses deux comptes Facebook, sans établir qu'il en soit l'auteur. LFI plaide une « erreur de partage » d'un modérateur ; il dénonce une « campagne d'accusation d'antisémitisme ».",X("Euronews","https://fr.euronews.com/2026/12/10/des-posts-antisemites-relayes-sur-les-comptes-de-jean-luc-melechon-lfi-plaide-des-erreurs-")]],
- news:[["13 déc. 2026","Les adhérents écologistes approuvent à 67 % (participation : 75 %) la coalition avec LFI et le soutien à sa candidature.",P("https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon")],
+ news:[["17 déc. 2026","Meeting à Capesterre-Belle-Eau (Guadeloupe), environ 3 000 personnes selon l'organisation. S'oppose à un changement des dates du scrutin : « Nous sommes menacés de chaos et ce n'est pas du tout le bon moment ».",X("AFP / Boursorama",U.bourMelG)],
+  ["13 déc. 2026","Meeting au Robert (Martinique).",X("Site de campagne","https://melenchon2027.fr/evenement/jlm/meeting-de-jean-luc-melenchon-au-robert/")],
+  ["13 déc. 2026","Les adhérents écologistes approuvent à 67 % (participation : 75 %) la coalition avec LFI et le soutien à sa candidature.",P("https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon")],
   ["5 déc. 2026","Meeting au Havre (4 000 personnes dans la salle et 6 000 dehors selon les organisateurs). Appelle LFI à « impérativement élargir » sa base électorale et dénonce un « alignement » entre Marine Le Pen et David Lisnard.",X("La Gazette France / AFP","https://www.lagazettefrance.fr/article/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting")],
   ["1er déc. 2026","Publication de l'accord LFI–Écologistes (13 pages) : 95 circonscriptions réservées aux écologistes aux législatives, Premier ministre issu de LFI, financement et parrainages apportés par les écologistes.",L(U.lcpAcc)],
   ["30 nov. 2026","Les Écologistes annoncent une coalition « gouvernementale, programmatique, législative » avec LFI et des candidatures communes aux législatives (« Union populaire pour la 6ème République »).",L(U.lcpTonLfi)],
@@ -283,7 +306,8 @@ const C=[
   int:[["Renforcer la défense européenne et renouveler le soutien à l'Ukraine ; accuse Marine Le Pen et Jean-Luc Mélenchon de « fascination malsaine » pour Vladimir Poutine.",X("Euronews","https://fr.euronews.com/2026/11/18/immigration-retraites-ukraine-edouard-philippe-devoile-les-grandes-lignes-de-son-programme")]],
   edu:[["Autonomie des établissements (horaires, recrutement, uniforme), évaluations publiées, +20 % de salaire pour les enseignants, classes réduites en maternelle et primaire, retour des écoles normales.",P(U.psPh)],
        ["Universités libres de choisir leur sélection ; fermeture des formations à faible insertion.",P(U.psPh)]],
-  soc:[["Allocation familiale de 350 €/mois dès le premier enfant (dégressive), exonération d'impôt les trois premières années de l'enfant pour les classes moyennes, frais de notaire supprimés pour un premier achat avant 35 ans.",P(U.psPh)]]
+  soc:[["Allocation familiale de 350 €/mois dès le premier enfant (dégressive), exonération d'impôt les trois premières années de l'enfant pour les classes moyennes, frais de notaire supprimés pour un premier achat avant 35 ans.",P(U.psPh)],
+       ["Construire 4 millions de logements au cours de la prochaine décennie (déplacement dans le Nord, 19 décembre 2026).",X("Ouest-France / AFP",U.ofPh19)]]
  },
  bio:[["Énarque, membre du Conseil d'État, issu de la droite (UMP puis LR).",W("Édouard_Philippe")],
   ["Maire du Havre, réélu en mars 2026 ; député de Seine-Maritime de 2012 à 2017.",X("ÉlyséeScope","https://www.elyseescope.com/le-radar/edouard-philippe-programme-presidentielle-2027")],
@@ -295,6 +319,7 @@ const C=[
   ["Nouvelle enquête préliminaire (parquet du Havre)","Confirmée le 24 novembre 2026 après un signalement pour détournement de fonds publics à la communauté urbaine du Havre. Distincte de la précédente. Il se dit « pas du tout inquiet ».",X("Euronews","https://fr.euronews.com/2026/11/24/france-edouard-philippe-vise-par-de-nouveaux-soupcons-de-detournement-de-fonds-de-publics")]],
  polem:[["Novembre 2026","Bruno Retailleau et d'autres relancent l'idée d'une primaire de la droite et du centre, à laquelle il reste opposé.",X("DH / AFP","https://www.dhnet.be/dernieres-depeches/2026/11/04/primaire-a-droite-et-au-centre-retailleau-remet-la-pression-sur-philippe-C25CTRDLU5AMRJLJ2B5SM5QT6Q/")]],
  news:[["24 janv. 2027","À venir : grande réunion publique de campagne à Arras.",L("https://www.lcp.fr/index%2Ephp/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa")],
+  ["19 déc. 2026","Déplacement dans le Nord avec Gérald Darmanin (Templeuve-en-Pévèle, Lauwin-Planque, Douai) ; défend la fin des 35 heures par accord d'entreprise et la fin de la surtransposition des normes européennes, sous le slogan « ordre et progrès ».",X("Ouest-France / AFP",U.ofPh19)],
   ["15 déc. 2026","Sur BFMTV, dit avoir « parfaitement conscience » d'être derrière d'autres candidats dans les sondages et vouloir « monter le son » ; affirme n'avoir jamais pensé que la primaire aurait lieu.",X("BFMTV / Yahoo",U.bfmPh)],
   ["6 déc. 2026","Donne son accord, comme Gabriel Attal et Bruno Retailleau, à un débat demandé par 187 parlementaires, qui pourrait avoir lieu le 12 janvier.",X("Ouest-France / AFP",U.ofDeb)],
   ["3 déc. 2026","Juge que le second quinquennat d'Emmanuel Macron « sera le plus raté de la cinquième République » (vidéo pour le média Le Crayon) ; reconnaît avoir lui-même « raté des choses ».",L("https://lcp.fr/actualites/le-plus-rate-de-la-ve-republique-le-jugement-severe-d-edouard-philippe-sur-le-second")],
@@ -319,14 +344,16 @@ const C=[
   ["Connue comme chroniqueuse de l'émission « On n'est pas couché » (France 2) entre 2011 et 2014.",X("Le Temps","https://www.letemps.ch/en/world/france/essayist-natacha-polony-runs-for-president-to-propose-a-production-policy-on-french-soil")],
   ["Se réclame du « gaullisme social ».",X("Le Tribunal du Net","https://www.letribunaldunet.fr/politique/natacha-polony-politique-entre-soi.html")]],
  team:[],justice:[],polem:[],
- news:[["12 déc. 2026","Premier meeting de campagne à Paris (plus de 1 500 personnes selon son équipe) ; publie quinze mesures.",X("Site de campagne",U.polSite)],
+ news:[["20 déc. 2026","Dit avoir réuni 324 promesses de parrainage sur les 500 requises (BFMTV).",X("Site de campagne (revue de presse)",U.polAct)],
+  ["15-16 déc. 2026","Déplacement à Strasbourg consacré aux solidarités.",X("Site de campagne",U.polAct)],
+  ["12 déc. 2026","Premier meeting de campagne à Paris (plus de 1 500 personnes selon son équipe) ; publie quinze mesures.",X("Site de campagne",U.polSite)],
   ["14 oct. 2026","Annonce sa candidature sur France Inter.",X("Paris Match Belgique","https://www.parismatch.be/actualites/monde/2026/10/14/france-natacha-polony-annonce-sa-candidature-a-lelection-presidentielle-OUVKQKV6MBFQZCJKLBGST2N4CY/")],
   ["Fin août 2026","Lance un mouvement politique « pour tous les orphelins de la politique ».",X("Le Tribunal du Net","https://www.letribunaldunet.fr/politique/natacha-polony-politique-entre-soi.html")]]},
 
 /* ---------------- RETAILLEAU ---------------- */
 {id:"retailleau",name:"Bruno Retailleau",ini:"BR",party:"Les Républicains",born:"Né le 20 novembre 1960 à Cholet",tag:"Déclaré",
- status:"Candidat déclaré le 12 février 2026, puis désigné candidat de LR par les adhérents (73,8 %), sans primaire interne. A plaidé pour une primaire de toute la droite et du centre, que Gabriel Attal a jugée abandonnée le 14 décembre.",
- statusSrc:X("Le Temps","https://www.letemps.ch/monde/france-les-adherents-lr-propulsent-bruno-retailleau-comme-candidat-pour-la-presidentielle"),
+ status:"Candidat déclaré le 12 février 2026, puis désigné candidat de LR par les adhérents (73,8 %), sans primaire interne. A plaidé pour une primaire de toute la droite et du centre, que Gabriel Attal a jugée abandonnée le 14 décembre. Le 17 décembre, il s'est dit prêt à « tirer les conséquences du rapport de force » d'ici fin janvier-début février, sans annoncer de retrait.",
+ statusSrc:X("Entrevue / AFP",U.entRet),
  prog:{
   eco:[["197 Md€ d'économies, dont 56 Md€ rendus en baisses d'impôts aux entreprises et aux ménages, en grande partie conditionnées à sa révision constitutionnelle.",P("https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu")],
        ["Allocations plafonnées à 70 % du Smic, 15 heures d'activité par semaine en contrepartie du RSA.",E("https://www.europe1.fr/node/877862")]],
@@ -345,7 +372,9 @@ const C=[
  justice:[],
  polem:[["Avril 2026","Lettre ouverte à Emmanuel Macron, qui avait qualifié de « mabouls » les partisans de la fermeté envers l'Algérie. Il dit avoir été empêché d'agir sur ce dossier.",E("https://www.europe1.fr/node/929705")],
   ["2026","Critique une justice qu'il juge « politisée » et « très syndicale », qu'il veut réformer par référendum.",P("https://www.publicsenat.fr/actualites/politique/affaire-lyhanna-bruno-retailleau-juge-que-gerald-darmanin-a-fait-son-travail-et-met-en-cause-une-forme-de-laxisme-dans-linstitution-judiciaire")]],
- news:[["16 déc. 2026","Selon l'AFP, un ralliement à David Lisnard est évoqué dans son entourage, qui exclut un retrait avant Noël. Il répond : « Je continue ma campagne ».",X("AFP / Boursorama",U.bourRet)],
+ news:[["22 déc. 2026","Selon Europe 1, il poursuit sa campagne et n'entend pas s'effacer au profit d'une candidature qui « pourrait s'effondrer ». François-Xavier Bellamy dit n'avoir « aucune espèce d'inquiétude » sur une « convergence » avec David Lisnard.",E(U.e1RetLis)],
+  ["17 déc. 2026","À Valence, juge une candidature unique nécessaire et se dit prêt à « tirer les conséquences du rapport de force », avec une échéance fin janvier-début février ; il veut d'ici là inverser la tendance dans les sondages.",X("Entrevue / AFP",U.entRet)],
+  ["16 déc. 2026","Selon l'AFP, un ralliement à David Lisnard est évoqué dans son entourage, qui exclut un retrait avant Noël. Il répond : « Je continue ma campagne ».",X("AFP / Boursorama",U.bourRet)],
   ["15 déc. 2026","Présente un plan pour la protection de l'enfance.",X("Enfance & Jeunesse Infos","https://www.enfancejeunesseinfos.fr/aide-sociale-a-lenfance-bruno-retailleau-veut-en-finir-avec-une-loterie-territoriale/")],
   ["7 déc. 2026","Se démarque de David Lisnard : « je ne propose pas de privatiser la Sécurité sociale ».",X("DH / AFP",U.dhLis)],
   ["6 déc. 2026","Donne son accord, comme Gabriel Attal et Édouard Philippe, à un débat demandé par 187 parlementaires, qui pourrait avoir lieu le 12 janvier.",X("Ouest-France / AFP",U.ofDeb)],
@@ -370,7 +399,9 @@ const C=[
   ["Avait exprimé en septembre 2026 son « angoisse » face à la montée de l'extrême droite.",X("Le Temps","https://www.letemps.ch/en/world/judoka-teddy-riner-icon-of-french-sport-enters-the-race-for-the-elysee")]],
  team:[],justice:[],
  polem:[["Novembre 2026","Ses propos sur l'Ukraine au Salon des maires suscitent des réactions : Saxo Bank arrête son sponsoring, l'Unicef France suspend sa mission d'ambassadeur, et un maire retire son parrainage.",X("DH / AFP",U.dhRin)]],
- news:[["29 nov.-1er déc. 2026","Dit vouloir aller « au bout » de sa candidature (France 2). Plusieurs membres de son équipe partent (parrainages, relations presse, communication), en citant ses propos sur l'Ukraine.",L(U.lcpRinDep)],
+ news:[["26 déc. 2026","À venir : déplacement dans les Outre-mer (Guadeloupe, puis Martinique et Guyane), selon BFMTV.",X("BFMTV / Yahoo",U.bfmRin)],
+  ["15-22 déc. 2026","Reprend sa campagne après une quinzaine de jours de pause, avec un nouveau directeur de campagne et une nouvelle directrice de la communication. Lettre aux Français centrée sur la jeunesse, la santé et la réduction de la dette ; visite d'une entreprise à Toulouse (16 déc.) et rencontre avec des associations antillaises d'Île-de-France (19 déc.).",X("Entrevue",U.entRin)],
+  ["29 nov.-1er déc. 2026","Dit vouloir aller « au bout » de sa candidature (France 2). Plusieurs membres de son équipe partent (parrainages, relations presse, communication), en citant ses propos sur l'Ukraine.",L(U.lcpRinDep)],
   ["25 nov. 2026","Au Congrès des maires, dit disposer d'« une centaine » de promesses de parrainages sur les 500 requises.",X("DH / AFP",U.dhRin)],
   ["9 nov. 2026","Annonce sa candidature et met en ligne son site « La France qu'on veut ».",X("Mediaterranee","https://www.mediaterranee.com/0912026-presidentielle-2027-teddy-riner-candidat-pour-relever-la-france.html")]]},
 
@@ -432,7 +463,8 @@ const C=[
   ["Fonde La France humaniste en juin 2025 (devise : « justice sociale et ordre républicain »).",X("Afrique sur 7","https://www.afrique-sur7.fr/la-france-humaniste-parti-villepin-programme")]],
  team:[],justice:[],
  polem:[["Novembre 2026","Qualifie le RN et LFI de « deux ennemis complémentaires », tout en précisant ne pas les mettre « sur la même ligne ».",L("https://lcp.fr/index%2Ephp/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372")]],
- news:[["1er déc. 2026","Estime que David Lisnard n'a « aucune chance de pouvoir arriver au pouvoir » et le range, avec Marine Le Pen et Jean-Luc Mélenchon, parmi les « trois figures populistes ».",L("https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver")],
+ news:[["18-19 déc. 2026","Déplacement de campagne en Martinique.",X("Martinique la 1ère","https://la1ere.franceinfo.fr/martinique/presidentielle-2027-le-candidat-dominique-de-villepin-en-deplacement-en-martinique-les-18-et-19-decembre-1767437.html")],
+  ["1er déc. 2026","Estime que David Lisnard n'a « aucune chance de pouvoir arriver au pouvoir » et le range, avec Marine Le Pen et Jean-Luc Mélenchon, parmi les « trois figures populistes ».",L("https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver")],
   ["20 nov. 2026","Déclare sa candidature et publie 258 propositions.",L(U.lcpVil)],
   ["Oct. 2026","45 % de bonnes opinions dans le baromètre Ifop-Fiducial, mais environ 1,5 % d'intentions de vote.",X("L'Essentiel de l'éco","https://lessentieldeleco.fr/9698-dominique-de-villepin-nouveau-candidat-du-en-meme-temps/")]]},
 
@@ -475,13 +507,13 @@ const OTHERS=[
 const MAYBE=[
  ["Xavier Bertrand","Président LR des Hauts-de-France, doit se prononcer d'ici la fin de l'année.",L(U.lcpList)],
  ["François Hollande","Ancien président, dit vouloir décider « fin janvier ou début février », selon la dynamique de Raphaël Glucksmann.",X("Arab News / AFP","https://www.arabnews.fr/france/pr%C3%A9sidentielle-hollande-laisse-%C3%A0-glucksmann-jusqu%C3%A0-f%C3%A9vrier-pour-convaincre-3000674")],
- ["Bruno Le Maire","A présenté 50 propositions le 12 novembre.",L(U.lcpList)],
  ["Élisabeth Borne","Dit avoir « des idées à porter au débat ».",L(U.lcpList)],
  ["Thierry Breton","« Je ne ferme pas la porte. »",L(U.lcpList)],
- ["Christine Lagarde, Matthieu Pigasse","Évoqués, sans décision.",L(U.lcpList)],
- ["Bernard Cazeneuve","A dit au printemps 2026 vouloir être candidat (mouvement La Convention) ; absent de la liste des déclarés de LCP au 1er décembre, mais classé parmi les déclarés par Toute l'Europe au 14 décembre.",X("Toute l'Europe",U.touteEu)]
+ ["Christine Lagarde, Matthieu Pigasse","Évoqués, sans décision.",L(U.lcpList)]
 ];
 const OUT=[
+ ["Bruno Le Maire","Annonce le 22 décembre 2026 qu'il ne sera pas candidat (« je ne veux pas ajouter de la confusion à la confusion »), sans soutien formel.",E(U.e1LeMaire)],
+ ["Bernard Cazeneuve","Renonce à se présenter et officialise le 18 décembre 2026 son soutien à Raphaël Glucksmann.",L(U.lcpCaz)],
  ["Marine Tondelier","Se retire le 13 décembre 2026 et soutient Jean-Luc Mélenchon, après le vote des adhérents écologistes.",X("AFP / Orange",U.orEco)],
  ["Karim Bouamrane","Retire sa candidature le 3 décembre 2026 et soutient Raphaël Glucksmann.",X("Toute l'Europe",U.touteEu)],
  ["François Ruffin","Retire sa candidature le 21 novembre 2026, faute de primaire de toute la gauche, sans soutenir aucun candidat.",L("https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de")],
@@ -489,18 +521,17 @@ const OUT=[
 ];
 
 const AG=[
- ["16 déc. 2026","Cour de cassation : décision attendue sur la transmission des QPC du dossier de Marine Le Pen.",X("Sud Radio / AFP",U.srLP)],
- ["Avant Noël 2026","Décision annoncée du ministre de l'Intérieur sur les dates du scrutin, après avoir reçu une vingtaine de partis le 15 décembre. Un avancement aux 11 et 25 avril est à l'étude.",E(U.e1Dates)],
+ ["26 déc. 2026","Début d'un déplacement de Teddy Riner dans les Outre-mer, selon BFMTV.",X("BFMTV / Yahoo",U.bfmRin)],
  ["Fin déc. 2026","Xavier Bertrand doit dire s'il est candidat.",L(U.lcpList)],
  ["Janv. 2027","Volet institutions et volume 2 du programme d'Édouard Philippe.",L(U.lcpList)],
  ["12 janv. 2027","Débat envisagé entre Gabriel Attal, Édouard Philippe et Bruno Retailleau, selon leurs entourages.",X("Ouest-France / AFP",U.ofDeb)],
  ["24 janv. 2027","Réunion publique d'Édouard Philippe à Arras.",L("https://www.lcp.fr/index%2Ephp/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa")],
  ["Fin janv.-début févr. 2027","Décision annoncée de François Hollande sur une candidature.",X("Arab News / AFP","https://www.arabnews.fr/france/pr%C3%A9sidentielle-hollande-laisse-%C3%A0-glucksmann-jusqu%C3%A0-f%C3%A9vrier-pour-convaincre-3000674")],
- ["7 févr. 2027","Date limite de publication du décret de convocation des électeurs pour un premier tour le 18 avril.",X("Le Club des juristes","https://www.leclubdesjuristes.com/politique/presidentielle-de-2027-un-calendrier-electoral-sous-contraintes-constitutionnelles-18363/")],
- ["4 mars 2027","Examen du pourvoi de Marine Le Pen par la Cour de cassation, si les QPC ne sont pas transmises au Conseil constitutionnel.",E(U.e1LP)],
- ["12 mars 2027","Date limite des 500 parrainages d'élus et d'inscription sur les listes électorales.",X("info.gouv.fr","https://www.info.gouv.fr/index.php/actualite/tout-ce-qu-il-faut-savoir-sur-l-election-presidentielle")],
+ ["31 janv. 2027","Date limite de publication du décret de convocation des électeurs, qui fixera le calendrier détaillé (parrainages, listes électorales).",L(U.lcpDates)],
+ ["4 mars 2027","Examen du pourvoi de Marine Le Pen par la Cour de cassation (QPC non transmises le 16 décembre).",L(U.lcpLPcass)],
+ ["Mars 2027","Date limite des 500 parrainages d'élus : 12 mars selon le calendrier initial, avancée avec le nouveau calendrier (date exacte fixée par le décret).",X("Ouest-France","https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-sont-avancees-aux-11-et-25-avril-8393151d-a7db-45e3-9e4b-7c72cbc202e8")],
  ["Printemps 2027","Le Conseil constitutionnel publie la liste officielle des candidats.",X("info.gouv.fr","https://www.info.gouv.fr/public/index.php/actualite/presidentielle-2027-date-a-retenir-et-informations-cles")],
- ["Début avr. 2027","Décision possible de la Cour de cassation sur le pourvoi de Marine Le Pen.",L("https://lcp.fr/actualites/pourvoi-de-marine-le-pen-la-cour-de-cassation-pourrait-etre-en-mesure-de-se-prononcer")],
- ["18 avr. 2027","Premier tour (date retenue en juillet 2026, avancement au 11 avril à l'étude, décision annoncée avant Noël).",X("service-public.gouv.fr","https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr")],
- ["2 mai 2027","Second tour (même réserve).",X("service-public.gouv.fr","https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr")]
+ ["Début avr. 2027","Décision attendue de la Cour de cassation sur le pourvoi de Marine Le Pen, environ un mois après l'audience.",L(U.lcpLPcass)],
+ ["11 avr. 2027","Premier tour. Date annoncée par l'Élysée le 23 décembre 2026, au lieu du 18 avril initialement retenu.",L(U.lcpDates)],
+ ["25 avr. 2027","Second tour (au lieu du 2 mai).",L(U.lcpDates)]
 ];

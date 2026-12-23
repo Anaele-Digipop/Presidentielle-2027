@@ -241,8 +241,8 @@ nav.bar a[data-v=candidats]{--na:var(--c-vi)}nav.bar a[data-v=comparer]{--na:var
 </head>
 <body>
 <header class="top"><div class="wrap row">
-  <div><h1><span class="k">Présidentielle</span><span class="yr">2027</span></h1><p>Les candidats, sans parti pris. Infos vérifiées au 16 décembre 2026.</p></div>
-  <div class="count"><b id="jj">J-…</b><span>avant le 1er tour, 18 avril</span></div>
+  <div><h1><span class="k">Présidentielle</span><span class="yr">2027</span></h1><p>Les candidats, sans parti pris. Infos vérifiées au 23 décembre 2026.</p></div>
+  <div class="count"><b id="jj">J-…</b><span>avant le 1er tour, 11 avril</span></div>
 </div></header>
 
 <main class="wrap">
@@ -313,7 +313,7 @@ nav.bar a[data-v=candidats]{--na:var(--c-vi)}nav.bar a[data-v=comparer]{--na:var
       <div class="item"><h3>Sources</h3><p>Presse nationale et régionale, AFP, chaînes parlementaires (LCP, Public Sénat), sites officiels, Wikipédia pour les éléments biographiques anciens. Un lien accompagne chaque information.</p></div>
       <div class="item"><h3>Onglet « Éco & IA »</h3><p>Les étiquettes Concret / Vague / Rien indiquent le niveau de détail des propositions publiées, pas un jugement sur leur intérêt. Certaines sources sont des synthèses de presse spécialisée ; elles sont citées sous chaque ligne.</p></div>
       <div class="item"><h3>Sondages à part</h3><p>Les intentions de vote ne figurent jamais sur les fiches des candidats, pour ne pas installer de hiérarchie. Elles ont leur propre onglet, avec des fourchettes multi-instituts, les mentions légales et une explication de la méthode.</p></div>
-      <div class="item"><h3>Mise à jour</h3><p>Version figée au 16 décembre 2026.</p></div>
+      <div class="item"><h3>Mise à jour</h3><p>Version figée au 23 décembre 2026.</p></div>
     </div>
   </section>
 </main>
@@ -395,7 +395,7 @@ drawCmp();
 document.getElementById('agenda').innerHTML=AG.map(a=>`<div class="item"><span class="date">${esc(a[0])}</span><div><p>${esc(a[1])}</p>${src(a[2])}</div></div>`).join('');
 
 const now=new Date();const t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-const d=Math.round((new Date(2027,3,18)-t0)/864e5);
+const d=Math.round((new Date(2027,3,11)-t0)/864e5);
 document.getElementById('jj').textContent=d>0?'J-'+d:(d===0?'Jour J':'Scrutin passé');
 
 let proTab='ia',proCrit=null;
@@ -426,7 +426,7 @@ const rangeTxt=(a,b)=>a==null?`≤ ${fmt(b)} %`:(a===b?`${fmt(a)} %`:`${fmt(a)}�
 let grp='a35';
 const mid=(a,b)=>(a+b)/2;
 const byScore=s=>C.filter(c=>s[c.id]).sort((x,y)=>mid(s[y.id][0]??s[y.id][1],s[y.id][1])-mid(s[x.id][0]??s[x.id][1],s[x.id][1])||s[y.id][1]-s[x.id][1]);
-function banned(){const d=new Date(),k=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();return ['2027-4-17','2027-4-18','2027-5-1','2027-5-2'].includes(k)}
+function banned(){const d=new Date(),k=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();return ['2027-4-10','2027-4-11','2027-4-24','2027-4-25'].includes(k)}
 function pollHTML(){
  if(banned())return `<div class="warn"><b>Onglet suspendu.</b> La loi interdit de publier ou de commenter des sondages électoraux la veille et le jour du scrutin. Il réapparaîtra après la fermeture des bureaux de vote.</div>`;
  const agg={};POLLS.forEach(p=>Object.entries(p.s).forEach(([id,[a,b]])=>{const g=agg[id]||(agg[id]={min:Infinity,max:-Infinity,n:0});if(a!=null)g.min=Math.min(g.min,a);g.max=Math.max(g.max,b);g.n++}));
