@@ -1,5 +1,5 @@
 // Réseau d'abord (pour toujours montrer la dernière version), cache en secours (hors connexion)
-const CACHE='p27-v7';
+const CACHE='p27-v8';
 const CORE=['./','index.html','data.js','pro.js','sondages.js','guide.js','boussole.js','manifest.webmanifest','icons/icon-192.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==CACHE).map(x=>caches.delete(x)))));self.clients.claim()});
